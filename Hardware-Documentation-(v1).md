@@ -7,13 +7,14 @@
 
 Heltec Module requires 3.3 volts or 5 volts to function, so a voltage divider circuit is required.
 
-# **Voltage Divider Circuit Components**
+## **Voltage Divider Circuit Components**
 * 1x 220 Ohm Resistor
 * 1x 100 Ohm Resistor
 * 1x 1000 Ohm Resistor
 
-![](https://github.com/Stautyr/RapidStrike/blob/main/Wiring%20Diagram.png)
+## Wiring Diagram
+![Wiring Diagram](https://user-images.githubusercontent.com/47163082/183483169-d1af89cd-02b1-43fe-b20b-9d6918532f3f.png)
 
-# Future Changes:
+## Future Changes:
 The power source may change in later iterations
 Most likely to replace the voltage divider with a buck converter
