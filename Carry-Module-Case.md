@@ -1,9 +1,10 @@
 ## Required:
 * 2x AA Wired Battery Boxes
 * DIYmalls 915MHz ESP32 LoRa OLED 0.96 SX1276 Module + LoRa Antenna U.FL IPEX to SMA
-* {} mm screws
-* {} mm screws
-* 4x {} mm threaded inserts 
+* 4x M2.5 screws
+* 4x M2.5 Nuts
+* 4x M3 screws
+* 4x M3*6*5 threaded inserts 
 
 ## 3D Printing information
 **Printer:** Ender 3
