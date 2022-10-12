@@ -6,3 +6,4 @@ One of the core features of this project is being able to land on node on a high
 * 2x Tiankongrc MG90S servos
 
 ### Link to plane templates
+* https://forum.flitetest.com/index.php?resources%2Fft-goblin-plans.24%2F
