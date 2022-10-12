@@ -9,7 +9,7 @@
 ## 3D Printing information
 **Printer:** Ender 3
 
-**Material:** PLA
+**Material:** PLA/PETG
 
 ## Print Settings:
 Place Holder
